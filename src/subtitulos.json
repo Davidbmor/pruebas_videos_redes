@@ -1,0 +1,1050 @@
+[
+  [
+    {
+      "text": "¿Cuántas",
+      "startMs": 279,
+      "endMs": 709,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " aceitunas",
+      "startMs": 709,
+      "endMs": 1299,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hacen",
+      "startMs": 1299,
+      "endMs": 1569,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "falta",
+      "startMs": 1569,
+      "endMs": 1904,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " para",
+      "startMs": 1904,
+      "endMs": 2114,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 2114,
+      "endMs": 2223,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " litro",
+      "startMs": 2223,
+      "endMs": 2518,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 2518,
+      "endMs": 2608,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "aceite?",
+      "startMs": 2608,
+      "endMs": 3938,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Vamos",
+      "startMs": 3938,
+      "endMs": 4278,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 4278,
+      "endMs": 4338,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " seguirlas.",
+      "startMs": 4338,
+      "endMs": 5003,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Todo",
+      "startMs": 5549,
+      "endMs": 5909,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " empieza",
+      "startMs": 5909,
+      "endMs": 6319,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " con",
+      "startMs": 6319,
+      "endMs": 6499,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 6499,
+      "endMs": 6674,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "sacudida.",
+      "startMs": 6674,
+      "endMs": 8109,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Las",
+      "startMs": 8109,
+      "endMs": 8298,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ramas",
+      "startMs": 8298,
+      "endMs": 8608,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " vibran",
+      "startMs": 8608,
+      "endMs": 8938,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 8938,
+      "endMs": 9003,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "las",
+      "startMs": 9003,
+      "endMs": 9183,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " aceitunas",
+      "startMs": 9183,
+      "endMs": 9773,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " caen",
+      "startMs": 9773,
+      "endMs": 10027,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sobre",
+      "startMs": 10027,
+      "endMs": 10312,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " las",
+      "startMs": 10312,
+      "endMs": 10482,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "redes.",
+      "startMs": 10482,
+      "endMs": 10973,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Directas",
+      "startMs": 12249,
+      "endMs": 12749,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 12749,
+      "endMs": 12794,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 12794,
+      "endMs": 12874,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " almazara.",
+      "startMs": 12874,
+      "endMs": 14279,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "El",
+      "startMs": 14279,
+      "endMs": 14424,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " camión",
+      "startMs": 14424,
+      "endMs": 14784,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " vuelca",
+      "startMs": 14784,
+      "endMs": 15093,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " las",
+      "startMs": 15093,
+      "endMs": 15268,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "aceitunas",
+      "startMs": 15268,
+      "endMs": 15878,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 15878,
+      "endMs": 15983,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 15983,
+      "endMs": 16168,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tolva.",
+      "startMs": 16168,
+      "endMs": 16648,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Primero,",
+      "startMs": 18249,
+      "endMs": 19239,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 19239,
+      "endMs": 19384,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " soplo",
+      "startMs": 19384,
+      "endMs": 19724,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 19724,
+      "endMs": 19844,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " aire",
+      "startMs": 19844,
+      "endMs": 20089,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " se",
+      "startMs": 20089,
+      "endMs": 20234,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "lleva",
+      "startMs": 20234,
+      "endMs": 20494,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " las",
+      "startMs": 20494,
+      "endMs": 20688,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hojas.",
+      "startMs": 20688,
+      "endMs": 21968,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Luego,",
+      "startMs": 21968,
+      "endMs": 22773,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 22773,
+      "endMs": 22918,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " agua",
+      "startMs": 22918,
+      "endMs": 23173,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " quita",
+      "startMs": 23173,
+      "endMs": 23443,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 23443,
+      "endMs": 23553,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "tierra.",
+      "startMs": 23553,
+      "endMs": 24034,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Al",
+      "startMs": 24349,
+      "endMs": 24479,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " molino",
+      "startMs": 24479,
+      "endMs": 24844,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " va",
+      "startMs": 24844,
+      "endMs": 24969,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 24969,
+      "endMs": 25059,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " aceituna",
+      "startMs": 25059,
+      "endMs": 25554,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "entera,",
+      "startMs": 25554,
+      "endMs": 26354,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sí,",
+      "startMs": 26354,
+      "endMs": 27034,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " con",
+      "startMs": 27034,
+      "endMs": 27233,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hueso",
+      "startMs": 27233,
+      "endMs": 27518,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 27518,
+      "endMs": 27583,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "todo.",
+      "startMs": 27583,
+      "endMs": 28773,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Sale",
+      "startMs": 28773,
+      "endMs": 29028,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hecha",
+      "startMs": 29028,
+      "endMs": 29263,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pasta.",
+      "startMs": 29263,
+      "endMs": 29758,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Las",
+      "startMs": 30949,
+      "endMs": 31129,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " palas",
+      "startMs": 31129,
+      "endMs": 31434,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mueven",
+      "startMs": 31434,
+      "endMs": 31754,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 31754,
+      "endMs": 31854,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pasta",
+      "startMs": 31854,
+      "endMs": 32174,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "despacio.",
+      "startMs": 32174,
+      "endMs": 33609,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Así",
+      "startMs": 33609,
+      "endMs": 33848,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " se",
+      "startMs": 33848,
+      "endMs": 33993,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " juntan",
+      "startMs": 33993,
+      "endMs": 34373,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " las",
+      "startMs": 34373,
+      "endMs": 34528,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "gotitas",
+      "startMs": 34528,
+      "endMs": 34978,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 34978,
+      "endMs": 35063,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " aceite.",
+      "startMs": 35063,
+      "endMs": 35638,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "¿Extracción",
+      "startMs": 36813,
+      "endMs": 37217,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 37217,
+      "endMs": 37293,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " frío?",
+      "startMs": 37293,
+      "endMs": 38178,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " A",
+      "startMs": 38178,
+      "endMs": 38234,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " menos",
+      "startMs": 38234,
+      "endMs": 38429,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "de",
+      "startMs": 38429,
+      "endMs": 38497,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " veintisiete",
+      "startMs": 38497,
+      "endMs": 38957,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " grados.",
+      "startMs": 38957,
+      "endMs": 39385,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Ahora,",
+      "startMs": 39949,
+      "endMs": 40734,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 40734,
+      "endMs": 40844,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " girar.",
+      "startMs": 40844,
+      "endMs": 42049,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "La",
+      "startMs": 42049,
+      "endMs": 42179,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " centrífuga",
+      "startMs": 42179,
+      "endMs": 42794,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " separa",
+      "startMs": 42794,
+      "endMs": 43149,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 43149,
+      "endMs": 43238,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "aceite",
+      "startMs": 43238,
+      "endMs": 43638,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 43638,
+      "endMs": 43783,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " agua",
+      "startMs": 43783,
+      "endMs": 44048,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 44048,
+      "endMs": 44108,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 44108,
+      "endMs": 44198,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 44198,
+      "endMs": 44353,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "restos",
+      "startMs": 44353,
+      "endMs": 44703,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sólidos.",
+      "startMs": 44703,
+      "endMs": 45280,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Del",
+      "startMs": 46299,
+      "endMs": 46514,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " depósito",
+      "startMs": 46514,
+      "endMs": 47034,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 47034,
+      "endMs": 47079,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 47079,
+      "endMs": 47184,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " botella.",
+      "startMs": 47184,
+      "endMs": 48529,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "Y",
+      "startMs": 48529,
+      "endMs": 48624,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " para",
+      "startMs": 48624,
+      "endMs": 48854,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ser",
+      "startMs": 48854,
+      "endMs": 49049,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " virgen",
+      "startMs": 49049,
+      "endMs": 49418,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " extra,",
+      "startMs": 49418,
+      "endMs": 50233,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "el",
+      "startMs": 50233,
+      "endMs": 50373,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " aceite",
+      "startMs": 50373,
+      "endMs": 50773,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tiene",
+      "startMs": 50773,
+      "endMs": 51043,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " que",
+      "startMs": 51043,
+      "endMs": 51158,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pasar",
+      "startMs": 51158,
+      "endMs": 51488,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 51488,
+      "endMs": 51602,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "análisis",
+      "startMs": 51602,
+      "endMs": 52167,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 52167,
+      "endMs": 52222,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 52222,
+      "endMs": 52407,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cata.",
+      "startMs": 52407,
+      "endMs": 52852,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "¿Y",
+      "startMs": 53582,
+      "endMs": 53659,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 53659,
+      "endMs": 53762,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " respuesta?",
+      "startMs": 53762,
+      "endMs": 55079,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Para",
+      "startMs": 55079,
+      "endMs": 55286,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 55286,
+      "endMs": 55384,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "litro",
+      "startMs": 55384,
+      "endMs": 55626,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " suelen",
+      "startMs": 55626,
+      "endMs": 55925,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hacer",
+      "startMs": 55925,
+      "endMs": 56153,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " falta",
+      "startMs": 56153,
+      "endMs": 56457,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "entre",
+      "startMs": 56457,
+      "endMs": 56711,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cuatro",
+      "startMs": 56711,
+      "endMs": 57006,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 57006,
+      "endMs": 57056,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " seis",
+      "startMs": 57056,
+      "endMs": 57289,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " kilos",
+      "startMs": 57289,
+      "endMs": 57554,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 57554,
+      "endMs": 57635,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "aceitunas.",
+      "startMs": 57635,
+      "endMs": 58355,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+]

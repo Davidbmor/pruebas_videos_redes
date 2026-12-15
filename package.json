@@ -1,7 +1,7 @@
 {
   "name": "faeca-almazara",
   "version": "1.0.0",
-  "description": "My Remotion video",
+  "description": "Cómo se hace el aceite de oliva virgen extra · FAECA Granada",
   "repository": {},
   "license": "UNLICENSED",
   "engines": {
@@ -9,10 +9,16 @@
   },
   "private": true,
   "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "5.3.2",
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@fontsource/instrument-serif": "5.3.1",
+    "@remotion/captions": "4.0.550",
     "@remotion/cli": "4.0.550",
+    "@types/three": "0.187.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.550"
+    "remotion": "4.0.550",
+    "three": "0.187.0"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.550",
@@ -24,6 +30,10 @@
   },
   "scripts": {
     "dev": "remotion studio",
+    "capturas": "remotion render AceiteReel revision/reel/fotogramas --frames=0,24,49,66,92,120,171,239,325,394,489,528,563,645,711,804,914,1008,1137,1166,1289,1376,1465,1570,1710 --image-format=png --scale=0.5 --concurrency=2 --is-production=false",
+    "avance": "remotion render AceiteReel out/avance-reel.mp4 --frames=0-179 --scale=0.5 --codec=h264 --crf=19 --concurrency=2 --is-production=false",
+    "comprobar:camara": "node tools/comprobar-camara.cjs",
+    "render": "remotion render AceiteReel out/aceite-de-oliva-reel.mp4 --codec=h264 --crf=17 --pixel-format=yuv420p --concurrency=2",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc"
